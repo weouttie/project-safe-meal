@@ -14,6 +14,7 @@ Thank you. This project only works because people share what they actually know.
 | **Add a missing place** | A restaurant, cafe, bar or market we don't have |
 | **Add a menu** | A link to a place's own menu, or your photos of it, so its dishes can be counted by diet |
 | **Add an experience** | A scenic stop, lookout, trailhead, picnic spot, scenic drive or detour |
+| **Propose a diet or detail** | Add to the shared lists: a diet or restriction we don't track yet, or a new detail for experiences ([vocab/](vocab/README.md)) |
 
 One place per issue. Each form asks how you know, and has the contribution terms (below) as required checkboxes.
 

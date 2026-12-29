@@ -37,3 +37,9 @@ A small library implementing [provenance.md](../provenance.md): who wrote each f
 - A writer only overwrites a field it owns, or an empty one.
 - A re-import only replaces stamps for fields it actually wrote, so other writers' provenance stays intact.
 - An automated value is retracted only by the same source re-reading without it.
+
+## vocab/vocab.mjs and experiences/hikeDifficulty.mjs
+
+- `validateDiets`, `validateExperienceDetails`: check the shared lists in [vocab/](../vocab/README.md). Run by `npm test`.
+- `dietBadges(evidence)`: which diet icons to show in colour (marked) and grey (likely).
+- `hikeDifficulty(lengthKm, elevationGainM)`: easiest to very strenuous, using the NPS Shenandoah method.

@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "about": "Details Project Safe Meal tracks for experiences (and, where they fit, places). Each detail has a type: flag (yes / no / unknown), level (one of the listed values), number (with a unit), or text. icon is an Ionicons name (ionic.io/ionicons, MIT). Every value carries provenance and expires after recheckMonths. Propose additions with the 'Propose a diet or detail' issue form.",
+  "groups": [
+    { "id": "getting_there", "name": "Getting there" },
+    { "id": "facilities", "name": "Facilities" },
+    { "id": "accessibility", "name": "Accessibility" },
+    { "id": "activities", "name": "Things to do" },
+    { "id": "hike", "name": "Hike" },
+    { "id": "conditions", "name": "Conditions" }
+  ],
+  "details": [
+    { "id": "parking", "group": "getting_there", "name": "Parking", "type": "level", "values": ["none", "street", "lot_free", "lot_paid"], "icon": "car", "recheckMonths": 12, "status": "active" },
+    { "id": "bike_rack", "group": "getting_there", "name": "Bike rack", "type": "flag", "icon": "bicycle", "recheckMonths": 12, "status": "active" },
+    { "id": "transit_nearby", "group": "getting_there", "name": "Transit within a 10-minute walk", "type": "flag", "icon": "bus", "recheckMonths": 12, "status": "active" },
+    { "id": "ev_charging", "group": "getting_there", "name": "EV charging", "type": "flag", "icon": "flash", "recheckMonths": 12, "status": "active" },
+    { "id": "road_condition", "group": "getting_there", "name": "Road in", "type": "level", "values": ["paved", "gravel", "rough_high_clearance", "4x4_only"], "icon": "navigate", "recheckMonths": 6, "status": "active" },
+
+    { "id": "restrooms", "group": "facilities", "name": "Restrooms", "type": "level", "values": ["none", "portable", "building", "seasonal"], "icon": "male-female", "recheckMonths": 6, "status": "active" },
+    { "id": "drinking_water", "group": "facilities", "name": "Drinking water", "type": "flag", "icon": "water", "recheckMonths": 6, "status": "active" },
+    { "id": "picnic_tables", "group": "facilities", "name": "Picnic tables", "type": "flag", "icon": "restaurant", "recheckMonths": 12, "status": "active" },
+    { "id": "shade", "group": "facilities", "name": "Shade", "type": "level", "values": ["none", "some", "plenty"], "icon": "umbrella", "recheckMonths": 12, "status": "active" },
+    { "id": "trash_bins", "group": "facilities", "name": "Trash bins", "type": "flag", "icon": "trash", "recheckMonths": 12, "status": "active" },
+    { "id": "food_nearby", "group": "facilities", "name": "Food within 1 km", "type": "flag", "icon": "fast-food", "recheckMonths": 12, "status": "active" },
+    { "id": "cell_signal", "group": "facilities", "name": "Cell signal", "type": "level", "values": ["none", "weak", "good"], "icon": "cellular", "recheckMonths": 12, "status": "active" },
+
+    { "id": "step_free_access", "group": "accessibility", "name": "Step-free access", "type": "flag", "icon": "accessibility", "recheckMonths": 12, "status": "active" },
+    { "id": "paved_path", "group": "accessibility", "name": "Paved or firm path", "type": "flag", "icon": "footsteps", "recheckMonths": 12, "status": "active" },
+    { "id": "accessible_restroom", "group": "accessibility", "name": "Accessible restroom", "type": "flag", "icon": "accessibility", "recheckMonths": 12, "status": "active" },
+    { "id": "stroller_friendly", "group": "accessibility", "name": "Stroller-friendly", "type": "flag", "icon": "walk", "recheckMonths": 12, "status": "active" },
+    { "id": "dogs", "group": "accessibility", "name": "Dogs", "type": "level", "values": ["not_allowed", "on_leash", "off_leash_area"], "icon": "paw", "recheckMonths": 12, "status": "active" },
+
+    { "id": "hiking", "group": "activities", "name": "Hiking", "type": "flag", "icon": "trail-sign", "recheckMonths": 24, "status": "active" },
+    { "id": "biking", "group": "activities", "name": "Biking trail", "type": "level", "values": ["paved", "gravel", "mountain_bike"], "icon": "bicycle", "recheckMonths": 24, "status": "active" },
+    { "id": "swimming", "group": "activities", "name": "Swimming allowed", "type": "flag", "icon": "water", "recheckMonths": 6, "status": "active" },
+    { "id": "fishing", "group": "activities", "name": "Fishing", "type": "flag", "icon": "fish", "recheckMonths": 12, "status": "active" },
+    { "id": "paddling", "group": "activities", "name": "Kayak or canoe launch", "type": "flag", "icon": "boat", "recheckMonths": 12, "status": "active" },
+    { "id": "viewpoint", "group": "activities", "name": "Viewpoint", "type": "flag", "icon": "eye", "recheckMonths": 24, "status": "active" },
+    { "id": "sunset_view", "group": "activities", "name": "Sunset view", "type": "flag", "icon": "partly-sunny", "recheckMonths": 24, "status": "active" },
+    { "id": "stargazing", "group": "activities", "name": "Dark sky for stargazing", "type": "flag", "icon": "moon", "recheckMonths": 24, "status": "active" },
+    { "id": "photo_spot", "group": "activities", "name": "Photo spot", "type": "flag", "icon": "camera", "recheckMonths": 24, "status": "active" },
+    { "id": "kid_friendly", "group": "activities", "name": "Good for kids", "type": "flag", "icon": "happy", "recheckMonths": 12, "status": "active" },
+    { "id": "campfire", "group": "activities", "name": "Fire rings allowed", "type": "flag", "icon": "bonfire", "recheckMonths": 6, "status": "active" },
+
+    { "id": "hike_difficulty", "group": "hike", "name": "Difficulty", "type": "level", "values": ["easiest", "moderate", "moderately_strenuous", "strenuous", "very_strenuous"], "icon": "trending-up", "recheckMonths": 24, "status": "active", "computedFrom": ["hike_length_km", "hike_elevation_gain_m"], "note": "Computed from length and elevation gain (tools/experiences/hikeDifficulty.mjs); a contributor's own rating is kept beside it, never in place of it." },
+    { "id": "hike_length_km", "group": "hike", "name": "Length", "type": "number", "unit": "km", "icon": "map", "recheckMonths": 24, "status": "active" },
+    { "id": "hike_elevation_gain_m", "group": "hike", "name": "Elevation gain", "type": "number", "unit": "m", "icon": "trending-up", "recheckMonths": 24, "status": "active" },
+    { "id": "hike_route", "group": "hike", "name": "Route", "type": "level", "values": ["loop", "out_and_back", "point_to_point"], "icon": "infinite", "recheckMonths": 24, "status": "active" },
+    { "id": "hike_surface", "group": "hike", "name": "Surface", "type": "level", "values": ["paved", "gravel", "dirt", "rocky", "scramble"], "icon": "footsteps", "recheckMonths": 24, "status": "active" },
+    { "id": "hike_blazed", "group": "hike", "name": "Marked trail", "type": "flag", "icon": "flag", "recheckMonths": 24, "status": "active" },
+
+    { "id": "best_season", "group": "conditions", "name": "Best season", "type": "level", "values": ["spring", "summer", "fall", "winter", "all_year"], "icon": "calendar", "recheckMonths": 24, "status": "active" },
+    { "id": "crowds", "group": "conditions", "name": "Crowds on a weekend", "type": "level", "values": ["quiet", "some", "busy"], "icon": "people", "recheckMonths": 12, "status": "active" },
+    { "id": "fee", "group": "conditions", "name": "Entry or parking fee", "type": "flag", "icon": "cash", "recheckMonths": 12, "status": "active" },
+    { "id": "hours_limited", "group": "conditions", "name": "Closes at night", "type": "flag", "icon": "time", "recheckMonths": 12, "status": "active" }
+  ]
+}

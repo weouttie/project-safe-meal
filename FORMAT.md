@@ -37,6 +37,20 @@ Once people confirm or correct a record, each field carries a stamp of who last 
 "fields": { "hours": { "src": "witness", "at": "2027-01-10T12:00:00Z", "h": "3f2a9c01b7d4", "confirmations": 3 } }
 ```
 
+## Details (`details`)
+
+Experiences, and places where they fit, carry details from [vocab/experience-details.json](vocab/experience-details.json). Each one has its own stamp:
+
+```json
+"details": {
+  "bike_rack": { "value": true, "src": "witness", "at": "2027-01-10T12:00:00Z", "confirmations": 2 },
+  "hike_length_km": { "value": 6.4, "src": "witness", "at": "2027-01-10T12:00:00Z" },
+  "hike_difficulty": { "value": "moderate", "computed": true }
+}
+```
+
+A detail older than its `recheckMonths` is shown as "not checked lately".
+
 ## Experience-only fields
 
 | Field | Values |
@@ -61,5 +75,7 @@ Tier 1, dish counts from a dated menu ([tools/dietary](tools/dietary/dishCounts.
 - `marked` counts dishes the menu itself labels.
 - `likely` counts unlabelled dishes that strong clues suggest. Always shown as "likely", never as "marked".
 - Allergens and gluten are never guessed.
+
+Diet ids come from [vocab/diets.json](vocab/diets.json). Apps show `marked` diets in colour and `likely` ones in grey ([vocab/README.md](vocab/README.md)).
 
 Tier 2 (owner statement) and Tier 3 (visitors' reports) formats will be added here before those layers open.

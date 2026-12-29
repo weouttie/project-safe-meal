@@ -31,6 +31,10 @@ Open data and open source are different grants. Neither license covers the other
 - One person's word doesn't publish a fact. Facts go live when independent people agree, and anything can be reverted.
 - Dietary claims follow strict rules. We never publish "celiac safe", "allergy safe" or a certification we haven't checked in the certifier's own register ([dietary.md](dietary.md)).
 
+## Shared lists
+
+The diets and restrictions we track, and the details we record for experiences (bike racks, parking, restrooms, hike length, elevation and difficulty...), are open lists anyone can add to: see [vocab/](vocab/README.md). Diets marked by a menu or owner show in colour; likely ones show in grey; allergens are never guessed.
+
 ## Contributing
 
 - **On GitHub:** [open an issue](https://github.com/weouttie/project-safe-meal/issues/new/choose) and pick a form: fix a place, add a missing place, add a menu, or add an experience.

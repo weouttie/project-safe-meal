@@ -1,0 +1,62 @@
+name: Propose a diet or detail
+description: Add a diet or restriction to the list, or a new detail for experiences (e.g. "bike repair stand", "wheelchair-accessible viewpoint").
+title: "Propose: <name>"
+labels: ["vocab", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The lists live in vocab/diets.json and vocab/experience-details.json. A new entry starts as "proposed" and becomes "active" once a maintainer accepts it and at least 3 people have used it.
+  - type: dropdown
+    id: list
+    attributes:
+      label: Which list?
+      options:
+        - Diet or restriction
+        - Experience detail
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      placeholder: e.g. Nightshade-free, or Bike repair stand
+    validations:
+      required: true
+  - type: textarea
+    id: meaning
+    attributes:
+      label: What it means, precisely
+      description: How would two different people check it the same way?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: For a diet, what kind is it?
+      options:
+        - Lifestyle (e.g. vegan, keto)
+        - Medical (e.g. low FODMAP)
+        - Allergen (never guessed, only marked)
+        - Religious (e.g. halal, Jain)
+        - Not a diet
+  - type: dropdown
+    id: type
+    attributes:
+      label: For a detail, what kind of answer?
+      options:
+        - Yes / no
+        - One of a few levels (list them below)
+        - A number with a unit
+        - Not a detail
+  - type: input
+    id: icon
+    attributes:
+      label: Suggested icon (optional)
+      description: An Ionicons name from ionic.io/ionicons, or a short abbreviation.
+  - type: textarea
+    id: why
+    attributes:
+      label: Who needs it, and why
+    validations:
+      required: true
