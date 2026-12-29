@@ -1,3 +1,5 @@
+<a href="https://weouttie.com"><img src="docs/assets/weouttie-icon.svg" alt="WeOuttie" width="72" height="72"></a>
+
 # Project Safe Meal
 
 An open community building place data together: what people can eat where, and the experiences worth stopping for, from lookouts and scenic drives to roadside detours.
@@ -22,7 +24,7 @@ There's no data in this repository yet. It launches with the documents, the [too
 | **Data**: everything under `data/`, and the community's contributions | CC BY 4.0. Credit "Project Safe Meal contributors". | [LICENSE-DATA](LICENSE-DATA) |
 | Data that came from an open upstream | Each record's `provenance.license` names its upstream's license: CDLA-Permissive-2.0 for Overture, ODbL for OpenStreetMap (kept in separate files), CC0 for Wikidata. | [LICENSES/](LICENSES/) |
 
-Open data and open source are different grants. Neither license covers the other.
+Open data and open source are different grants. Neither license covers the other, and neither covers the WeOuttie name or icon.
 
 ## How the data stays honest
 
@@ -37,7 +39,7 @@ The diets and restrictions we track, and the details we record for experiences (
 
 ## Contributing
 
-- **On GitHub:** [open an issue](https://github.com/weouttie/project-safe-meal/issues/new/choose) and pick a form: fix a place, add a missing place, add a menu, or add an experience.
+- **On GitHub:** [open an issue](https://github.com/weouttie/project-safe-meal/issues/new/choose) and pick a form: fix a place, add a missing place, add a menu, add an experience, or propose a diet or detail.
 - **In the WeOuttie app:** Suggest a fix, Add a menu, or add your own photos on any place.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for the terms, and [what happens next](docs/what-happens-next.md) for how a contribution gets into the data.

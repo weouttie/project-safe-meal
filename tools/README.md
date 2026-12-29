@@ -1,6 +1,6 @@
 # Tools
 
-Three tools, each runnable on its own, with no account or key needed. Code is MIT ([LICENSE](../LICENSE)).
+Two command-line tools (`overture`, `dietary`) and three small libraries (`provenance`, `vocab`, `experiences`). None needs an account or key. Code is MIT ([LICENSE](../LICENSE)).
 
 Requirements: Node 22+ for the JavaScript tools; Python 3.9+ and `pip install duckdb` for the Overture extract.
 

@@ -19,6 +19,7 @@ Neighbourhood quests (for example "fix every Flushing cafe") get their own label
 | Label | Meaning |
 |---|---|
 | `fix-a-place`, `add-a-place`, `add-a-menu`, `add-an-experience` | Which form it came from |
+| `vocab` | A proposed diet or detail for the [shared lists](../vocab/README.md) |
 | `needs-review` | Not looked at yet |
 | `needs-confirmation` | Looks right; waiting for a second, independent person |
 | `accepted` | In the data, or in the next release |
