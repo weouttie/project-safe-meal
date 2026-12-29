@@ -7,7 +7,7 @@ The lists that make Project Safe Meal's data detailed and comparable. Anyone can
 | [diets.json](diets.json) | Diets and restrictions: lifestyle, medical, allergen and religious |
 | [experience-details.json](experience-details.json) | Details for experiences: getting there, facilities, accessibility, things to do, hikes, conditions |
 
-`npm test` checks both files, so a bad entry can't be merged.
+`npm test` checks both files, and runs on every pull request, so a bad entry shows up before it's merged.
 
 ## Diet icons: colour and grey
 
