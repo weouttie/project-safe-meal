@@ -2,7 +2,7 @@
 
 An open community building place data together: what people can eat where, and the experiences worth stopping for, from lookouts and scenic drives to roadside detours.
 
-> **Nothing here is guaranteed.** Project Safe Meal publishes the best evidence the community can gather, with the source and date on every fact. Kitchens change their recipes and suppliers, and trails, roads and lookouts change with the seasons. "Safe" in our name is what we're working toward, never a certification. Always tell the restaurant about your allergy or celiac disease, check access and conditions before you go, and judge for yourself.
+> **Nothing here is guaranteed.** The community publishes the best dietary evidence it can, with the source and date on every fact. Kitchens change their recipes and suppliers, and trails, roads and lookouts change with the seasons. Each person judges for themselves. Project Safe Meal publishes facts and evidence counts, never safety certifications. You will never see "celiac-safe" or "allergy-safe" here as a claim about a place. "Safe" in our name is what we're working toward. Always tell the restaurant about your allergy or celiac disease, and check access and conditions before you go.
 
 ## What's here
 
@@ -12,14 +12,17 @@ An open community building place data together: what people can eat where, and t
 | Experiences | Scenic stops, lookouts, trailheads, detours, with access type and safety notes ([experiences.md](experiences.md)) | Coming |
 | Places | Restaurants, cafes and other places: existence, address, hours, links | Later, on a quarterly lag |
 
-There's no data in this repository yet. It will arrive in [data/](data/) in the order above. See [Roadmap](#roadmap).
+There's no data in this repository yet. It launches with the documents, the [tools](tools/README.md) and the [data format](FORMAT.md). Data will arrive in [data/](data/) in the order above. See [Roadmap](#roadmap).
 
 ## Licenses: two separate grants
 
-- **Data** (everything under `data/`): [CC BY 4.0](LICENSE). Use it for anything, including commercially, as long as you credit "Project Safe Meal contributors". Some layers carry their upstream's license too, for example OpenStreetMap data under ODbL. Every row says which.
-- **Code** (tools, converters, scripts): [MIT](LICENSE-CODE).
+| What | License | File |
+|---|---|---|
+| **Code**: everything under `tools/` | MIT | [LICENSE](LICENSE) |
+| **Data**: everything under `data/`, and the community's contributions | CC BY 4.0. Credit "Project Safe Meal contributors". | [LICENSE-DATA](LICENSE-DATA) |
+| Data that came from an open upstream | Each record's `provenance.license` names its upstream's license: CDLA-Permissive-2.0 for Overture, ODbL for OpenStreetMap (kept in separate files), CC0 for Wikidata. | [LICENSES/](LICENSES/) |
 
-Open data and open source are different grants. Neither file covers the other.
+Open data and open source are different grants. Neither license covers the other.
 
 ## How the data stays honest
 
@@ -40,9 +43,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). In short: tell us what you know first-h
 
 ## Roadmap
 
-1. **Now:** the community, these rules, and contributions.
-2. **First data:** the dietary evidence layer, under CC BY 4.0.
+1. **Now:** the community, these rules, the [tools](tools/README.md) and the [data format](FORMAT.md). No data dump yet.
+2. **Next:** the dietary evidence layer, under CC BY 4.0.
 3. **Then:** experiences.
-4. **Later:** the full place dataset, published on a quarterly lag once community contributions sustain it.
+4. **Later:** the full place dataset, on a quarterly lag, when the steward announces it.
 
-High-volume and commercial access to fresh data will be a metered, paid API. It funds the infrastructure. There will never be a free unlimited API. The published files stay free.
+Until then, and alongside it, commercial and high-volume access to fresh data is through WeOuttie's paid, metered API. There is never a free unlimited API tier. The published files stay free.

@@ -6,7 +6,7 @@ Thank you. This project only works because people share what they actually know.
 
 1. **In the WeOuttie app:** answer one-tap questions about places you've been to, add a missing place, or add photos you took yourself.
 2. **On GitHub:** open an issue with the place, what's wrong or missing, and how you know.
-3. **Code:** improvements to the tools in this repository are welcome as pull requests, under the MIT license.
+3. **Code:** improvements to the tools in this repository are welcome as pull requests, under the MIT license ([LICENSE](LICENSE)).
 
 ## What happens next
 

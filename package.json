@@ -1,0 +1,11 @@
+{
+  "name": "project-safe-meal-tools",
+  "private": true,
+  "description": "Tools for Project Safe Meal open data. No dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tools/**/*.test.mjs\" && python3 -m unittest discover -s tools/overture"
+  }
+}
