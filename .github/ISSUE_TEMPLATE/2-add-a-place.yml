@@ -1,0 +1,64 @@
+name: Add a missing place
+description: A restaurant, cafe, bar or market that's missing.
+title: "Add: <place name>, <neighbourhood>"
+labels: ["add-a-place", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: A new place goes live after a second person confirms it, or straight away with your own photo of its storefront showing its name.
+  - type: input
+    id: place
+    attributes:
+      label: Place name
+      description: As written on its sign.
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Street address
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of place?
+      options:
+        - Restaurant
+        - Cafe
+        - Bar
+        - Market
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Its own website or menu link (optional)
+      description: The place's own site, not a listing on another app.
+  - type: textarea
+    id: photo
+    attributes:
+      label: Storefront photo (optional, but it lets the place go live sooner)
+      description: Drag in a photo you took yourself that shows the name. No people's faces, please.
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you know?
+      options:
+        - I was there recently
+        - I'm the owner or work there
+        - I live or work nearby
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Contribution terms
+      description: Required. See CONTRIBUTING.md.
+      options:
+        - label: This is my own first-hand knowledge (I was there, or I own the place), or it comes from an open source listed in provenance.md.
+          required: true
+        - label: I did not copy it from Google, Yelp, Foursquare, TripAdvisor, or any other site or app that forbids reuse.
+          required: true
+        - label: I license this contribution under CC BY 4.0, and the project may relicense it under other open licenses.
+          required: true

@@ -33,7 +33,10 @@ Open data and open source are different grants. Neither license covers the other
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md). In short: tell us what you know first-hand, from the WeOuttie app or as a GitHub issue. Your contribution is published under this project's licenses.
+- **On GitHub:** [open an issue](https://github.com/weouttie/project-safe-meal/issues/new/choose) and pick a form: fix a place, add a missing place, add a menu, or add an experience.
+- **In the WeOuttie app:** Suggest a fix, Add a menu, or add your own photos on any place.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the terms, and [what happens next](docs/what-happens-next.md) for how a contribution gets into the data.
 
 **Business owners:** to fix or remove something about your place, see [corrections.md](corrections.md).
 

@@ -2,32 +2,61 @@
 
 Thank you. This project only works because people share what they actually know.
 
-## Ways to contribute
+## Ways to contribute today
 
-1. **In the WeOuttie app:** answer one-tap questions about places you've been to, add a missing place, or add photos you took yourself.
-2. **On GitHub:** open an issue with the place, what's wrong or missing, and how you know.
-3. **Code:** improvements to the tools in this repository are welcome as pull requests, under the MIT license ([LICENSE](LICENSE)).
+### On GitHub: pick a form
+
+[Open an issue](https://github.com/weouttie/project-safe-meal/issues/new/choose) and choose:
+
+| Form | Use it for |
+|---|---|
+| **Fix a place** | Wrong city or neighbourhood, closed, moved, wrong hours, phone or website, a duplicate |
+| **Add a missing place** | A restaurant, cafe, bar or market we don't have |
+| **Add a menu** | A link to a place's own menu, or your photos of it, so its dishes can be counted by diet |
+| **Add an experience** | A scenic stop, lookout, trailhead, picnic spot, scenic drive or detour |
+
+One place per issue. Each form asks how you know, and has the contribution terms (below) as required checkboxes.
+
+### In the WeOuttie app
+
+On any place:
+- **Suggest a fix:** correct the website, phone, hours, or whether it's open, closed or moved.
+- **Add a menu:** paste a link to its menu page or PDF.
+- **Add photos** you took yourself.
+
+Owners can **claim their business** and update hours, phone, website and menu link directly.
+
+### Code
+
+Improvements to the [tools](tools/README.md) are welcome as pull requests, under the MIT license ([LICENSE](LICENSE)). Run `npm test` first.
+
+### Coming later (not available yet)
+
+One-tap "is this still right?" questions in the app, adding places and experiences from the app, photo tags (Inside, Outside, Food, Drinks, Menu, Storefront), and visitors' dietary reports. They'll be added here when they're live.
 
 ## What happens next
 
-A contribution is a proposal until independent people agree with it. Most simple facts go live after 2 independent confirmations. Closures, new places and dietary facts need more ([provenance.md](provenance.md), [dietary.md](dietary.md)). Anything can be reverted.
+See [docs/what-happens-next.md](docs/what-happens-next.md). In short: a person reviews every issue. Simple facts go live once a second, independent person agrees, or straight away with your own photo as evidence. Anything can be reverted.
 
 ## Contribution terms
 
 By contributing data, you confirm that:
 
 - it's **your own first-hand knowledge** (you were there, or you own the place), or it comes from one of the open sources listed in [provenance.md](provenance.md);
-- you did **not** copy it from Google, Yelp, Foursquare, TripAdvisor, or any other service or website that forbids reuse;
-- you license it to the project under **CC BY 4.0**, and allow the project to relicense it under other open licenses;
+- you did **not** copy it from Google, Yelp, Foursquare, TripAdvisor, or any other service or website that forbids reuse. Not even by looking it up there and typing it in;
+- you license it to the project under **CC BY 4.0** ([LICENSE-DATA](LICENSE-DATA)), and allow the project to relicense it under other open licenses;
 - photos you add are **your own**, and don't show identifiable people without their consent.
 
-Contributions are published as "Project Safe Meal contributors". Your username isn't published with the data.
+## Your privacy
+
+- **GitHub issues are public,** including your username and anything you write or attach. Only share what you're happy to have public.
+- **The published data doesn't include who contributed what.** It's credited to "Project Safe Meal contributors", and never records who visited where.
 
 ## Never contribute
 
-- Personal information about anyone: who visits where, home addresses, phone numbers of people (not businesses).
+- Personal information about anyone: who visits where, home addresses, private phone numbers.
 - Anything on private land or behind a closure ([experiences.md](experiences.md)).
-- Safety guarantees ([dietary.md](dietary.md)).
+- Safety guarantees such as "celiac-safe" or "allergy-safe" ([dietary.md](dietary.md)).
 
 ## Conduct
 

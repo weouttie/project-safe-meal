@@ -1,0 +1,77 @@
+name: Add an experience
+description: A scenic stop, lookout, trailhead, picnic spot, scenic drive or roadside detour worth going to.
+title: "Experience: <name>, <area>"
+labels: ["add-an-experience", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never add anything on private land, behind a closure, or reachable only by trespassing (see experiences.md).
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Its sign or common name, or a short description if it has none.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it is
+      description: Coordinates (e.g. 41.3125, -74.0060), or a road and the nearest landmark.
+    validations:
+      required: true
+  - type: dropdown
+    id: approx
+    attributes:
+      label: Should the location be shown exactly?
+      options:
+        - "Yes, show it exactly"
+        - "No, show an approximate area only (fragile or sensitive spot)"
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: Access
+      options:
+        - Public, free
+        - Fee
+        - Permit needed
+        - Seasonal
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: season
+    attributes:
+      label: Season (if seasonal)
+      placeholder: e.g. May to October
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety note (optional)
+      description: e.g. "unfenced drop at the edge", "4x4 only after rain".
+  - type: textarea
+    id: photo
+    attributes:
+      label: Your own photo (optional, but it lets it go live sooner)
+  - type: input
+    id: when
+    attributes:
+      label: When were you last there?
+      placeholder: e.g. 2027-01-10
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Contribution terms
+      description: Required. See CONTRIBUTING.md.
+      options:
+        - label: This is my own first-hand knowledge (I was there, or I own the place), or it comes from an open source listed in provenance.md.
+          required: true
+        - label: I did not copy it from Google, Yelp, Foursquare, TripAdvisor, or any other site or app that forbids reuse.
+          required: true
+        - label: I license this contribution under CC BY 4.0, and the project may relicense it under other open licenses.
+          required: true

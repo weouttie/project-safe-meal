@@ -1,0 +1,72 @@
+name: Fix a place
+description: Something about a place is wrong or missing (wrong city, closed, moved, hours, phone, website).
+title: "Fix: <place name>, <neighbourhood>"
+labels: ["fix-a-place", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks. Tell us only what you know first-hand. One place per issue.
+  - type: input
+    id: place
+    attributes:
+      label: Place name
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where it is
+      description: Street address, or neighbourhood and cross streets.
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What's wrong?
+      multiple: true
+      options:
+        - Wrong city or neighbourhood
+        - Wrong address
+        - Permanently closed
+        - Moved
+        - Wrong hours
+        - Wrong phone
+        - Wrong website
+        - Duplicate of another place
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What's correct
+      description: e.g. "It's in Flushing, not New York", or the right hours.
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How do you know?
+      options:
+        - I was there recently
+        - I'm the owner or work there
+        - I live or work nearby
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: When did you last see it this way?
+      placeholder: e.g. 2027-01-10
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Contribution terms
+      description: Required. See CONTRIBUTING.md.
+      options:
+        - label: This is my own first-hand knowledge (I was there, or I own the place), or it comes from an open source listed in provenance.md.
+          required: true
+        - label: I did not copy it from Google, Yelp, Foursquare, TripAdvisor, or any other site or app that forbids reuse.
+          required: true
+        - label: I license this contribution under CC BY 4.0, and the project may relicense it under other open licenses.
+          required: true

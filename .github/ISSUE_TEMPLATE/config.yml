@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Business owner? Claim your place in the WeOuttie app
+    url: https://weouttie.com
+    about: Verified owners can update hours, phone, website and menu link directly.
+  - name: Copyright, removal or personal-data request
+    url: https://github.com/weouttie/project-safe-meal/blob/main/corrections.md
+    about: How to reach us privately, instead of in a public issue.
